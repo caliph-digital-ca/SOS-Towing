@@ -431,6 +431,15 @@ instead of on the planned Dec 7 and Dec 21 dates. The scheduled publish tasks we
 - To add later: author bylines, first-hand paragraphs, real job photos (the drafts' alt text describes these),
   flatbed pricing, storage rate, insurance coverage.
 
+## Blog publishing cadence (decided 2026-12-03)
+
+SOS Towing blog posts are published **bi-weekly** from now on: one new post every two weeks.
+- Posts published so far: Nov 19 (2), Nov 25 (2), Dec 3 (2). All six stay live; none were unpublished,
+  to avoid 404s on URLs Google may already have crawled and broken related-reading links.
+- Post dates are not shown on the site (the Blogs collection has no date field and the template shows none),
+  so no visible dates needed changing.
+- Next post due **2026-12-17**, then Dec 31, Jan 14, Jan 28, and so on.
+
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
 - St. Albert slug is `st-albert2`. (Fixed 2026-11-13, staged; needs 301 redirect.)
