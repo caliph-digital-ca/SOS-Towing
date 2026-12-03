@@ -431,14 +431,35 @@ instead of on the planned Dec 7 and Dec 21 dates. The scheduled publish tasks we
 - To add later: author bylines, first-hand paragraphs, real job photos (the drafts' alt text describes these),
   flatbed pricing, storage rate, insurance coverage.
 
-## Blog publishing cadence (decided 2026-12-03)
+## Blog publishing schedule (bi-weekly, set 2026-12-03)
 
-SOS Towing blog posts are published **bi-weekly** from now on: one new post every two weeks.
-- Posts published so far: Nov 19 (2), Nov 25 (2), Dec 3 (2). All six stay live; none were unpublished,
-  to avoid 404s on URLs Google may already have crawled and broken related-reading links.
-- Post dates are not shown on the site (the Blogs collection has no date field and the template shows none),
-  so no visible dates needed changing.
-- Next post due **2026-12-17**, then Dec 31, Jan 14, Jan 28, and so on.
+The owner set a bi-weekly schedule. Post dates are not shown on the site (the Blogs collection has no date
+field), so the November dates below are planning dates only; those two posts stay live as they are.
+
+| Planned date | Post | CMS item | Status |
+|---|---|---|---|
+| 2026-11-03 | How Much Does Towing Cost in Edmonton? (2026 Price Guide) | `6aff252bb7ad248f736568e1` | Live |
+| 2026-11-17 | Car Won't Start in the Cold? Boost, Battery Replacement or Tow | `6aff26c5364e1bdcb473152c` | Live |
+| 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | Draft, scheduled |
+| 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | Draft, scheduled |
+| 2027-01-05 | How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | Draft, scheduled |
+| 2027-01-19 | Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | Draft, scheduled |
+
+The owner's list had "January 19, 2026" for the last post; it follows Jan 5, 2027, so it is scheduled for 2027-01-19.
+
+### What changed on 2026-12-03
+- Unpublished the last four posts (they were live since Nov 25 or Dec 3). Their URLs return 404 until each
+  is republished on its date. Check Search Console for 404s on these URLs; they clear once the post is live.
+- Removed links to unpublished posts so nothing live points to a 404:
+  - Towing Cost: FAQ link "how direct insurance billing works" and the related-reading links to the accident
+    and winch-out posts (republished).
+  - Car Won't Start: related-reading links to the accident and winch-out posts (republished).
+  - Accident draft: related-reading link to the winch-out post replaced by Car Won't Start.
+  - Towing Company draft: related-reading link to the luxury post removed.
+- Each scheduled publish (9:00 MT, a Claude scheduled task in this session) publishes the post and puts back
+  the links to it in posts already live: accident (Dec 8) in Towing Cost and Car Won't Start; winch-out
+  (Dec 22) in Towing Cost, Car Won't Start and Accident; luxury (Jan 19) in Towing Company.
+- The earlier "every two weeks from Dec 17" plan is replaced by this schedule.
 
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
