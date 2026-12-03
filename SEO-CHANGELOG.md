@@ -371,6 +371,64 @@ to a pro kit), so existing site photos were used and the alt text describes them
 - Article, HowTo and FAQPage JSON-LD: there is no per-post schema field.
 - The Drew's website and the GBP link could not be loaded from the cloud work environment.
 
+## 2026-12-03 — December blog posts (DRAFTS, scheduled to publish Dec 7 and Dec 21)
+
+Both created in the Blogs CMS as **drafts** (not on the live site, even on a full site publish).
+Publishing is scheduled from the Claude session: each item is published (item publish) at 9:00 MT on its date.
+
+| Post | CMS item | Slug | Publish |
+|---|---|---|---|
+| How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | `/blog/towing-company-edmonton` | 2026-12-07 |
+| Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | `/blog/luxury-flatbed-towing-edmonton` | 2026-12-21 |
+
+### Post 1: "How to Choose a Towing Company in Edmonton"
+| Field | Value |
+|---|---|
+| Meta description (144) | Need towing in Edmonton? See what Alberta's 2026 rules require, red flags to avoid and 7 questions to ask any tow company. 24/7: (780) 280-5535. |
+| Feature image | Existing asset `emergency-towing-tow-truck-loading-car-1200.webp` (1200px WebP, 90 KB) |
+| Image alt | Tow truck operator in orange coveralls loading a dark sedan onto a flatbed tow truck |
+
+- Anti-cannibalization links as briefed: the intro links the homepage once ("towing in Edmonton") and
+  Emergency Towing ("24/7 tow truck in Edmonton"). Prices stay in the cost guide; this post links there.
+- The "2026 rules" and "Which service" tables became bulleted lists (Webflow rich text has no tables).
+- Parking enforcement links to `/services/parking-enforcement-services` (the draft had an owner placeholder).
+- 7 questions kept. Questions 6 (storage) and 7 (insurance, payment) now tell the reader what to ask for,
+  instead of SOS's own storage rate, insurance coverage and payment methods (not confirmed).
+- Removed: author byline, the "What We See on Edmonton Roads" first-hand section and photo placeholders,
+  the "[confirm current average]" note (15-minute average is already stated on the site), and the
+  night/holiday rate note in the 24-hour FAQ.
+
+### Post 2: "Luxury Car Towing in Edmonton: When You Need a Flatbed"
+| Field | Value |
+|---|---|
+| Meta description (146) | Need a flatbed tow in Edmonton for a luxury, AWD or electric car? See which vehicles need one and how we tow without damage. 24/7: (780) 280-5535. |
+| Feature image | New asset `luxury-flatbed-towing-wheel-strap-640.webp` (640px WebP, 27 KB), converted from the existing "car delivered to dealership" stock photo |
+| Image alt | Tow operator securing a dark blue sports car to a flatbed with a soft wheel strap |
+
+- Luxury Car Towing is linked twice as briefed ("luxury car towing in Edmonton", "flatbed tow truck"),
+  plus the cost guide and Post 1.
+- The flatbed vs wheel-lift table became two lists; the price row was dropped (links to the cost guide instead).
+- "How We Protect Your Car": kept manufacturer tow points, soft wheel straps (stated on the Luxury Car Towing
+  service page) and EV Tow Mode. Removed the tilt-deck/ramps detail, before/after photos and insurance coverage
+  (owner placeholders).
+- FAQs: flatbed cost now says it is quoted by vehicle and distance; removed the 12V boost line from the Tesla FAQ
+  and the "Is my car insured on your truck?" FAQ. The lowered-car FAQ says "we load at a low angle and winch
+  slowly" (no ramps/extensions claim).
+- Removed: author byline, "What We See on Edmonton Roads" section and photo placeholders.
+
+### Not done / to check
+- Meta titles: the Blog template builds the title as `{h1} | SOS Towing` (77 and 80 characters). The drafts'
+  meta titles need their own template field.
+- Article, FAQPage and LocalBusiness JSON-LD: the Blog template has no per-post schema field (same as earlier posts).
+- Not verified from the cloud work environment: the Alberta Vehicle Towing and Storage Regulation details
+  (April 1, 2026 start, consent, written estimate, belongings access), the $100,000–$300,000 fines, the
+  Consumer Contact Centre number and the manufacturer manual quotes are as written in the drafts. Recheck the
+  alberta.ca page before Dec 7.
+- Owner to confirm: operators use EV Tow Mode and manufacturer tow points as described.
+- On Dec 21 (scheduled): add Post 2 to Post 1's "Related reading" and republish Post 1.
+- To add later: author bylines, first-hand paragraphs, real job photos (the drafts' alt text describes these),
+  flatbed pricing, storage rate, insurance coverage.
+
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
 - St. Albert slug is `st-albert2`. (Fixed 2026-11-13, staged; needs 301 redirect.)
