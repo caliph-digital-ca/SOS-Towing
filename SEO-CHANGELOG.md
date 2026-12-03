@@ -371,15 +371,17 @@ to a pro kit), so existing site photos were used and the alt text describes them
 - Article, HowTo and FAQPage JSON-LD: there is no per-post schema field.
 - The Drew's website and the GBP link could not be loaded from the cloud work environment.
 
-## 2026-12-03 — December blog posts (DRAFTS, scheduled to publish Dec 7 and Dec 21)
+## 2026-12-03 — December blog posts (PUBLISHED 2026-12-03)
 
-Both created in the Blogs CMS as **drafts** (not on the live site, even on a full site publish).
-Publishing is scheduled from the Claude session: each item is published (item publish) at 9:00 MT on its date.
+Both created in the Blogs CMS and published early at the owner's request (item publish, not a full site publish),
+instead of on the planned Dec 7 and Dec 21 dates. The scheduled publish tasks were deleted.
+- https://www.sostowing.ca/blog/towing-company-edmonton
+- https://www.sostowing.ca/blog/luxury-flatbed-towing-edmonton
 
 | Post | CMS item | Slug | Publish |
 |---|---|---|---|
-| How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | `/blog/towing-company-edmonton` | 2026-12-07 |
-| Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | `/blog/luxury-flatbed-towing-edmonton` | 2026-12-21 |
+| How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | `/blog/towing-company-edmonton` | 2026-12-03 (planned 12-07) |
+| Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | `/blog/luxury-flatbed-towing-edmonton` | 2026-12-03 (planned 12-21) |
 
 ### Post 1: "How to Choose a Towing Company in Edmonton"
 | Field | Value |
@@ -423,9 +425,9 @@ Publishing is scheduled from the Claude session: each item is published (item pu
 - Not verified from the cloud work environment: the Alberta Vehicle Towing and Storage Regulation details
   (April 1, 2026 start, consent, written estimate, belongings access), the $100,000–$300,000 fines, the
   Consumer Contact Centre number and the manufacturer manual quotes are as written in the drafts. Recheck the
-  alberta.ca page before Dec 7.
+  alberta.ca page. The live URLs could not be loaded from here either; check both pages open.
 - Owner to confirm: operators use EV Tow Mode and manufacturer tow points as described.
-- On Dec 21 (scheduled): add Post 2 to Post 1's "Related reading" and republish Post 1.
+- Done: Post 1's "Related reading" also links Post 2 ("Luxury Car Towing in Edmonton").
 - To add later: author bylines, first-hand paragraphs, real job photos (the drafts' alt text describes these),
   flatbed pricing, storage rate, insurance coverage.
 
