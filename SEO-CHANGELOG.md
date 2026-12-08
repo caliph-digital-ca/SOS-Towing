@@ -440,7 +440,7 @@ field), so the November dates below are planning dates only; those two posts sta
 |---|---|---|---|
 | 2026-11-03 | How Much Does Towing Cost in Edmonton? (2026 Price Guide) | `6aff252bb7ad248f736568e1` | Live |
 | 2026-11-17 | Car Won't Start in the Cold? Boost, Battery Replacement or Tow | `6aff26c5364e1bdcb473152c` | Live |
-| 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | Draft, scheduled |
+| 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | **Not published**: scheduled run failed 2026-12-08 (see below) |
 | 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | Draft, scheduled |
 | 2027-01-05 | How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | Draft, scheduled |
 | 2027-01-19 | Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | Draft, scheduled |
@@ -460,6 +460,13 @@ The owner's list had "January 19, 2026" for the last post; it follows Jan 5, 202
   the links to it in posts already live: accident (Dec 8) in Towing Cost and Car Won't Start; winch-out
   (Dec 22) in Towing Cost, Car Won't Start and Accident; luxury (Jan 19) in Towing Company.
 - The earlier "every two weeks from Dec 17" plan is replaced by this schedule.
+
+### 2026-12-08 scheduled publish failed
+The Webflow connection now authorizes only the Drew's Autosports site; the SOS Towing site and its Blogs
+collection return 404. Nothing was changed. The accident post is still a draft and the Towing Cost and
+Car Won't Start posts still have no links to it. To fix: reconnect the Webflow connector with access to the
+SOS Towing site, then rerun the Dec 8 steps (or publish the draft in Webflow by hand). The Dec 22, Jan 5 and
+Jan 19 runs will fail the same way until access is restored.
 
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
