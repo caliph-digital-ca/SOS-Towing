@@ -468,6 +468,18 @@ Car Won't Start posts still have no links to it. To fix: reconnect the Webflow c
 SOS Towing site, then rerun the Dec 8 steps (or publish the draft in Webflow by hand). The Dec 22, Jan 5 and
 Jan 19 runs will fail the same way until access is restored.
 
+### 2026-12-14 publish request: still blocked
+The owner asked again to publish "Is Accident Towing Free in Edmonton? How Insurance Billing Works".
+The Webflow connector is installed for the org but not connected (`connect_incomplete`), so it was not
+available in this session. Nothing changed in Webflow: the post (CMS item `6b06f5510f8e3c5e8e273c55`,
+slug `free-accident-towing-edmonton`) is still a draft.
+
+When access is back, publish the existing draft rather than creating a new item. It already has the edits
+from 2026-11-25 (meta description shortened to 158 characters, placeholders, byline and unconfirmed FAQs
+removed, billing table turned into a list). The draft resubmitted on 2026-12-14 still has those same
+placeholders. After publishing, put back the links to it in Towing Cost and Car Won't Start (see the
+2026-12-03 notes above).
+
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
 - St. Albert slug is `st-albert2`. (Fixed 2026-11-13, staged; needs 301 redirect.)
