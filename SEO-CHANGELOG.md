@@ -440,7 +440,7 @@ field), so the November dates below are planning dates only; those two posts sta
 |---|---|---|---|
 | 2026-11-03 | How Much Does Towing Cost in Edmonton? (2026 Price Guide) | `6aff252bb7ad248f736568e1` | Live |
 | 2026-11-17 | Car Won't Start in the Cold? Boost, Battery Replacement or Tow | `6aff26c5364e1bdcb473152c` | Live |
-| 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | **Not published**: scheduled run failed 2026-12-08 (see below) |
+| 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | Live 2026-12-14 (Dec 8 run failed; see below) |
 | 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | Draft, scheduled |
 | 2027-01-05 | How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | Draft, scheduled |
 | 2027-01-19 | Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | Draft, scheduled |
@@ -479,6 +479,18 @@ from 2026-11-25 (meta description shortened to 158 characters, placeholders, byl
 removed, billing table turned into a list). The draft resubmitted on 2026-12-14 still has those same
 placeholders. After publishing, put back the links to it in Towing Cost and Car Won't Start (see the
 2026-12-03 notes above).
+
+### 2026-12-14 accident post published
+The Webflow connector was reconnected with access to the SOS Towing site, and the Dec 8 steps were run:
+- Published the existing draft (item publish, not a full site publish):
+  https://www.sostowing.ca/blog/free-accident-towing-edmonton. Content unchanged from the draft described
+  above; the owner placeholders in the resubmitted text (byline, first-hand section, photos, basic-coverage,
+  storage and referral FAQs) are still left out until the owner supplies them.
+- Towing Cost: FAQ "Is accident towing really free?" links "how direct insurance billing works" to the post;
+  related reading adds "Is Accident Towing Free in Edmonton?". Republished.
+- Car Won't Start: related reading adds "Is Accident Towing Free in Edmonton?". Republished.
+- Still not done: Article/FAQPage/LocalBusiness JSON-LD and the meta title (Blog template has no fields for them).
+- The Dec 22, Jan 5 and Jan 19 scheduled runs should work now that access is restored.
 
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
