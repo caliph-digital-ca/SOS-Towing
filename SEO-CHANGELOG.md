@@ -441,7 +441,7 @@ field), so the November dates below are planning dates only; those two posts sta
 | 2026-11-03 | How Much Does Towing Cost in Edmonton? (2026 Price Guide) | `6aff252bb7ad248f736568e1` | Live |
 | 2026-11-17 | Car Won't Start in the Cold? Boost, Battery Replacement or Tow | `6aff26c5364e1bdcb473152c` | Live |
 | 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | Live 2026-12-14 (Dec 8 run failed; see below) |
-| 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | Draft, scheduled |
+| 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | **Not published**: scheduled run failed 2026-12-22 (same cause) |
 | 2027-01-05 | How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | Draft, scheduled |
 | 2027-01-19 | Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | Draft, scheduled |
 
@@ -467,6 +467,10 @@ collection return 404. Nothing was changed. The accident post is still a draft a
 Car Won't Start posts still have no links to it. To fix: reconnect the Webflow connector with access to the
 SOS Towing site, then rerun the Dec 8 steps (or publish the draft in Webflow by hand). The Dec 22, Jan 5 and
 Jan 19 runs will fail the same way until access is restored.
+
+### 2026-12-22 scheduled publish failed
+Same cause: the Webflow connection still lists only the Drew's Autosports site. Nothing was changed. The
+winch-out post is still a draft, along with the Dec 8 accident post.
 
 ### 2026-12-14 publish request: still blocked
 The owner asked again to publish "Is Accident Towing Free in Edmonton? How Insurance Billing Works".
