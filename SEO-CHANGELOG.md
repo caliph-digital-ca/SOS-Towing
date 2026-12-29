@@ -441,7 +441,7 @@ field), so the November dates below are planning dates only; those two posts sta
 | 2026-11-03 | How Much Does Towing Cost in Edmonton? (2026 Price Guide) | `6aff252bb7ad248f736568e1` | Live |
 | 2026-11-17 | Car Won't Start in the Cold? Boost, Battery Replacement or Tow | `6aff26c5364e1bdcb473152c` | Live |
 | 2026-12-08 | Is Accident Towing Free in Edmonton? How Insurance Billing Works | `6b06f5510f8e3c5e8e273c55` | Live 2026-12-14 (Dec 8 run failed; see below) |
-| 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | **Not published**: scheduled run failed 2026-12-22 (same cause) |
+| 2026-12-22 | Stuck in Snow or a Ditch in Edmonton? Winch-Out Cost and What to Do | `6b06f5510f8e3c5e8e273c57` | Live 2026-12-29 (Dec 22 run failed; see below) |
 | 2027-01-05 | How to Choose a Towing Company in Edmonton (2026 Driver's Guide) | `6b11a91b2c194c0ec678e095` | Draft, scheduled |
 | 2027-01-19 | Luxury Car Towing in Edmonton: When You Need a Flatbed (2026 Guide) | `6b11a91b2c194c0ec678e097` | Draft, scheduled |
 
@@ -495,6 +495,18 @@ The Webflow connector was reconnected with access to the SOS Towing site, and th
 - Car Won't Start: related reading adds "Is Accident Towing Free in Edmonton?". Republished.
 - Still not done: Article/FAQPage/LocalBusiness JSON-LD and the meta title (Blog template has no fields for them).
 - The Dec 22, Jan 5 and Jan 19 scheduled runs should work now that access is restored.
+
+### 2026-12-29 winch-out post published (Dec 22 catch-up)
+The owner reconnected Webflow, and site `69bb13b52a5c9c60f9778571` (SOS Towing) is listed again. The Dec 22
+steps were run 7 days late:
+- Published the existing draft (item publish, not a full site publish):
+  https://www.sostowing.ca/blog/car-winching-cost-edmonton. Content unchanged from the draft.
+- Added "Stuck in Snow or a Ditch?" (`/blog/car-winching-cost-edmonton`) to the end of the related reading
+  in Towing Cost, Car Won't Start and Accident, then republished all three. The stored article HTML of each
+  was checked against the intended text after the update and matched exactly.
+- The accident post's Dec 8 steps had already been done on 2026-12-14 (see above), so nothing else was owed.
+- Live now: Towing Cost, Car Won't Start, Accident, Winch-Out, plus the Cheap Towing and Roadside posts.
+  Still drafts: Towing Company (Jan 5, 2027) and Luxury (Jan 19, 2027), whose scheduled runs are still set.
 
 ## Open issues (not yet changed)
 - The street address is not shown anywhere visibly on the site (e.g. footer or Contact page).
